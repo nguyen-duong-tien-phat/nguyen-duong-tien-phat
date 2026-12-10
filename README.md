@@ -1,19 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-dark.svg">
-  <img src="assets/head-light.svg" alt="finn, software engineer in Vietnam. Trying to keep up with how AI is reshaping software. Or I'll just go sell coffee." width="720" />
-</picture>
-
-<a href="https://finn-ngn.vercel.app"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/row-portfolio-dark.svg">
-  <img src="assets/row-portfolio-light.svg" alt="portfolio: finn-ngn.vercel.app" width="720" />
-</picture></a>
-<br>
-<a href="https://www.linkedin.com/in/phat-nguyen-416758281/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/row-linkedin-dark.svg">
-  <img src="assets/row-linkedin-light.svg" alt="linkedin: phat-nguyen" width="720" />
-</picture></a>
-<br>
-<a href="mailto:phatndt268@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/row-email-dark.svg">
-  <img src="assets/row-email-light.svg" alt="email: phatndt268@gmail.com" width="720" />
-</picture></a>
+<img align="left" src="assets/cat.svg" alt="" width="168" height="182" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/text-dark.svg"><img src="assets/text-light.svg" alt="finn, Software Engineer in Vietnam. Trying to keep up with how AI is reshaping software. Or I'll just go sell coffee." width="520" height="116" /></picture><br>
+<a href="https://finn-ngn.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="portfolio" height="40" /></picture></a><a href="https://www.linkedin.com/in/phat-nguyen-416758281/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="linkedin" height="40" /></picture></a><a href="mailto:phatndt268@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="email" height="40" /></picture></a>
+<br clear="left" />
