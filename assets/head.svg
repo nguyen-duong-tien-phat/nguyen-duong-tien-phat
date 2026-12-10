@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.ink{fill:#3e2415}.clay{fill:#8a5a36}.mut{fill:#7a5f4a}.ln{stroke:#dccbb8}
+@media (prefers-color-scheme: dark){
+.ink{fill:#f1e6d8}.clay{fill:#d4a574}.mut{fill:#b9a58f}.ln{stroke:#3a2f27}
+}
+</style>
+<g class="s">
+<text x="0" y="44"><tspan class="ink" font-size="40" font-weight="700" letter-spacing="-1">finn</tspan><tspan class="clay" dx="16" font-size="18" font-weight="500">software engineer · Vietnam</tspan></text>
+<text class="mut" x="0" y="82" font-size="16">Trying to keep up with how AI is reshaping software.</text>
+<text class="mut" x="0" y="104" font-size="16">Or I'll just go sell coffee.</text>
+</g>
+</svg>
